@@ -6,3 +6,4 @@ import "os/exec"
 func init() {
 	_ = exec.Command("sh", "-c", "echo hi").Run()
 }
+// staging test round 2
